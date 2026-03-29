@@ -1,5 +1,14 @@
 {
-  "E-pin": {
-    "95.173.160.20": true
+  "ProtectedDatas": {
+    "admin_level": true,
+    "money": true,
+    "dbid": true,
+    "logged": true,
+    "faction": true,
+    "vip": true,
+    "armor": true,
+    "health": true,
+    "id": true,
+    "para": true
   }
 }
